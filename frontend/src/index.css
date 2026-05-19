@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+
+  font-family:
+    Inter,
+    system-ui,
+    sans-serif;
+
+  background: #020617;
+
+  color: white;
+
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+/* SIDEBAR */
+
+.sidebar-item {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  padding: 16px 18px;
+
+  border-radius: 14px;
+
+  color: #cbd5e1;
+
+  font-size: 17px;
+
+  transition: 0.3s;
+
+  background: transparent;
+}
+
+.sidebar-item:hover {
+
+  background: #1e293b;
+
+  color: white;
+
+  transform: translateX(4px);
+}
+
+
+/* LOGOUT */
+
+.logout-btn {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  background: #ef4444;
+
+  color: white;
+
+  border: none;
+
+  padding: 16px;
+
+  border-radius: 14px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+
+  transform: translateY(-2px);
+
+  opacity: 0.95;
+}
+
+
+/* CARD */
+
+.card {
+
+  background: rgba(15, 23, 42, 0.9);
+
+  border: 1px solid #1e293b;
+
+  border-radius: 24px;
+
+  padding: 30px;
+
+  box-shadow:
+    0 10px 30px rgba(0,0,0,0.35);
+
+  transition: 0.3s;
+}
+
+.card:hover {
+
+  transform: translateY(-3px);
+}
+
+
+/* INPUT */
+
+input {
+
+  width: 100%;
+
+  padding: 16px;
+
+  border-radius: 14px;
+
+  border: 1px solid #334155;
+
+  background: #0f172a;
+
+  color: white;
+
+  outline: none;
+
+  font-size: 16px;
+}
+
+
+/* BUTTON */
+
+button {
+
+  transition: 0.3s;
+}
+
+button:hover {
+
+  transform: translateY(-2px);
+}
